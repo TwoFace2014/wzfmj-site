@@ -1,0 +1,426 @@
+{
+  "source": "http://www.wzfmj.com",
+  "fetched_at": "2026-12-12",
+  "products": [
+    {
+      "original_id": "127",
+      "category": "weld-removal",
+      "source_url": "http://www.wzfmj.com/index.php/product/prodview/num/181/r_pid/182/r_d/127",
+      "category_source_url": "http://www.wzfmj.com/index.php/product/index/num/181/r_id/182",
+      "images": {
+        "main": "http://www.wzfmj.com/Public/update/17900897487513.jpg",
+        "detail": [
+          "http://www.wzfmj.com/ueditor/php/upload/image/20260922/1790089717144778.jpg",
+          "http://www.wzfmj.com/ueditor/php/upload/image/20260922/1790089741603930.jpg",
+          "http://www.wzfmj.com/ueditor/php/upload/image/20260922/1790089747572357.jpg"
+        ]
+      },
+      "zh": {
+        "title": "焊缝去除-转紧轮",
+        "slug": "weld-removal-tension-wheel-127",
+        "excerpt": "适合碳钢、不锈钢焊接前坡口预处理或焊缝去除，也可用于表面突起、余高、氧化层和锈层清理，以及大面积修磨和钻床刀具修磨。",
+        "specs": {
+          "model": "转紧轮",
+          "process": "碳钢、不锈钢焊接前坡口预处理；焊缝去除；表面突起与余高去除；氧化层、锈层快扫；大面积修磨；钻床刀具修磨。",
+          "highlights": "适合焊缝及表面修整，也可用于较大面积修磨。",
+          "applications": "焊接件、金属结构件和刀具修磨。"
+        }
+      },
+      "en": {
+        "title": "Tension Wheel for Weld Removal",
+        "slug": "weld-removal-tension-wheel",
+        "excerpt": "For weld preparation and weld removal on carbon steel and stainless steel, plus surface protrusion and excess weld removal, oxide and rust cleaning, larger-area conditioning and drill tool reconditioning.",
+        "specs": {
+          "model": "Tension wheel",
+          "process": "Weld preparation on carbon and stainless steel; weld removal; surface protrusion and excess weld removal; oxide and rust removal; larger-area conditioning; drill tool reconditioning.",
+          "highlights": "Suited to weld dressing and surface conditioning, including larger-area finishing.",
+          "applications": "Welded parts, metal structures and tool reconditioning."
+        }
+      }
+    },
+    {
+      "original_id": "128",
+      "category": "weld-removal",
+      "source_url": "http://www.wzfmj.com/index.php/product/prodview/num/181/r_pid/182/r_d/128",
+      "category_source_url": "http://www.wzfmj.com/index.php/product/index/num/181/r_id/182",
+      "images": {
+        "main": "http://www.wzfmj.com/Public/update/17900901799394.jpg",
+        "detail": [
+          "http://www.wzfmj.com/ueditor/php/upload/image/20260922/1790090131106669.jpg",
+          "http://www.wzfmj.com/ueditor/php/upload/image/20260922/1790090154951313.jpg",
+          "http://www.wzfmj.com/ueditor/php/upload/image/20260922/1790090171431289.jpg"
+        ]
+      },
+      "zh": {
+        "title": "角向磨光机用-KK打磨片",
+        "slug": "kk-grinding-disc-128",
+        "excerpt": "KK 系列打磨片适用于角向磨光机，可处理碳钢、不锈钢焊接前坡口、焊缝、表面突起、余高、氧化层和锈层，也可用于小面积修磨。",
+        "specs": {
+          "model": "KK 打磨片",
+          "process": "碳钢、不锈钢焊接前坡口预处理；焊缝去除；表面突起与余高去除；氧化层、锈层快扫；小面积修磨。",
+          "highlights": "面向角向磨光机使用，适合局部焊缝和表面修磨。",
+          "applications": "碳钢和不锈钢焊件的局部修磨与表面处理。"
+        }
+      },
+      "en": {
+        "title": "KK Grinding Disc for Angle Grinders",
+        "slug": "kk-grinding-disc",
+        "excerpt": "KK series grinding discs are intended for angle grinders, covering weld preparation, weld removal, surface protrusion and excess weld removal, oxide and rust cleaning, and smaller-area conditioning.",
+        "specs": {
+          "model": "KK grinding disc",
+          "process": "Weld preparation on carbon and stainless steel; weld removal; surface protrusion and excess weld removal; oxide and rust removal; smaller-area conditioning.",
+          "highlights": "Designed for angle grinders and local weld or surface conditioning.",
+          "applications": "Local finishing and surface preparation on carbon and stainless steel weldments."
+        }
+      }
+    },
+    {
+      "original_id": "129",
+      "category": "weld-removal",
+      "source_url": "http://www.wzfmj.com/index.php/product/prodview/num/181/r_pid/182/r_d/129",
+      "category_source_url": "http://www.wzfmj.com/index.php/product/index/num/181/r_id/182",
+      "images": {
+        "main": "http://www.wzfmj.com/Public/update/17900904923318.jpg",
+        "detail": [
+          "http://www.wzfmj.com/ueditor/php/upload/image/20260922/1790090415117256.jpg",
+          "http://www.wzfmj.com/ueditor/php/upload/image/20260922/1790090419255841.jpg",
+          "http://www.wzfmj.com/ueditor/php/upload/image/20260922/1790090423434973.jpg",
+          "http://www.wzfmj.com/ueditor/php/upload/image/20260922/1790090427683046.jpg",
+          "http://www.wzfmj.com/ueditor/php/upload/image/20260922/1790090432219377.jpg",
+          "http://www.wzfmj.com/ueditor/php/upload/image/20260922/1790090435132925.jpg"
+        ]
+      },
+      "zh": {
+        "title": "打磨调和-工业级砂页盘系列",
+        "slug": "industrial-flap-disc-129",
+        "excerpt": "工业级砂页盘将打磨与调和两道工序结合，适用于金属焊缝去除、去毛刺、除锈、表面预处理和边缘打磨。",
+        "specs": {
+          "model": "SYP15 / SYP16 / SYP17 / SYP18",
+          "abrasive": "陶瓷氧化铝混合磨料",
+          "grit_range": "60",
+          "dimensions": "4 英寸 / 100 × 16 mm",
+          "process": "金属焊缝去除、调和、去毛刺、除锈、表面预处理和边缘打磨。",
+          "packaging": "20 片/盒；200 片/箱",
+          "highlights": "打磨与调和同步完成；磨料结构磨损后可持续露出新磨料；长寿命和稳定输出。",
+          "applications": "碳钢、不锈钢等金属表面的焊缝与表面修整。",
+          "notes": "原站参数表标注最高转速 10,500–11,500 rpm，具体以产品型号标识为准。"
+        }
+      },
+      "en": {
+        "title": "GOFINE Industrial Flap Disc Series",
+        "slug": "industrial-flap-disc",
+        "excerpt": "A GOFINE industrial flap disc series that combines grinding and blending, for weld removal, deburring, rust removal, surface preparation and edge finishing on metal.",
+        "specs": {
+          "model": "SYP15 / SYP16 / SYP17 / SYP18",
+          "abrasive": "Ceramic alumina blend",
+          "grit_range": "60",
+          "dimensions": "4 in / 100 × 16 mm",
+          "process": "Weld removal, blending, deburring, rust removal, surface preparation and edge sanding on metal.",
+          "packaging": "20 pcs/box; 200 pcs/carton",
+          "highlights": "Grinding and blending in one step; fresh abrasive is exposed as the layer wears; consistent cutting and long service life.",
+          "applications": "Weld and surface finishing on carbon steel, stainless steel and other metals.",
+          "notes": "The original specification table lists a maximum speed of 10,500–11,500 rpm depending on model. Confirm the marking on the product before use."
+        }
+      }
+    },
+    {
+      "original_id": "94",
+      "category": "hard-cloth-belts",
+      "source_url": "http://www.wzfmj.com/index.php/product/prodview/num/163/r_pid/172/r_d/94",
+      "category_source_url": "http://www.wzfmj.com/index.php/product/index/num/163/r_id/172",
+      "images": {
+        "main": "http://www.wzfmj.com/Public/update/14607756173378.png",
+        "detail": [
+          "http://www.wzfmj.com/ueditor/php/upload/image/20160416/1460773253882652.gif",
+          "http://www.wzfmj.com/ueditor/php/upload/image/20160416/1460774940661657.gif"
+        ]
+      },
+      "zh": {
+        "title": "【Y53】粗加工钢铁砂带",
+        "slug": "y53-zirconia-belt-94",
+        "excerpt": "Y53 采用锆刚玉磨料和多层植砂，适合钢铁铸件、浇冒口、毛刺和金属氧化皮的粗加工。",
+        "specs": {
+          "model": "Y53",
+          "abrasive": "锆刚玉磨料，40 锆，多层植砂",
+          "backing": "Y 布，聚酯布，耐水耐油",
+          "grit_range": "24 / 36 / 40 / 60 / 80",
+          "dimensions": "50 × 2108 mm",
+          "process": "粗加工钢铁铸件、浇冒口和毛刺；去除金属氧化皮。",
+          "highlights": "多层植砂；复合粘接剂剥离强度高；适合大压力磨削。",
+          "applications": "不锈钢、合金钢铸件和浇口等重载磨削。",
+          "notes": "压力不足时接触面增大可能影响切削表现；具体粒度需结合工件和设备选择。"
+        }
+      },
+      "en": {
+        "title": "Y53 Zirconia Abrasive Belt for Heavy Stock Removal",
+        "slug": "y53-zirconia-belt",
+        "excerpt": "Y53 uses zirconia alumina and multilayer abrasive coating for heavy stock removal on steel castings, gates and risers, burrs and mill scale.",
+        "specs": {
+          "model": "Y53",
+          "abrasive": "Zirconia alumina, 40% zirconia, multilayer coating",
+          "backing": "Y-weight polyester cloth, water- and oil-resistant",
+          "grit_range": "24 / 36 / 40 / 60 / 80",
+          "dimensions": "50 × 2108 mm",
+          "process": "Heavy stock removal on steel castings, gates, risers and burrs; mill scale removal.",
+          "highlights": "Multilayer abrasive coating; composite bond with high peel strength; suited to heavy-pressure grinding.",
+          "applications": "Heavy grinding on stainless steel and alloy steel castings and gates.",
+          "notes": "Insufficient pressure can increase the contact area and affect cutting performance. Select the grit for the actual workpiece and machine."
+        }
+      }
+    },
+    {
+      "original_id": "97",
+      "category": "soft-cloth-belts",
+      "source_url": "http://www.wzfmj.com/index.php/product/prodview/num/163/r_pid/173/r_d/97",
+      "category_source_url": "http://www.wzfmj.com/index.php/product/index/num/163/r_id/173",
+      "images": {
+        "main": "http://www.wzfmj.com/Public/update/14609430401457.gif",
+        "detail": [
+          "http://www.wzfmj.com/ueditor/php/upload/image/20160418/1460942321246484.png",
+          "http://www.wzfmj.com/ueditor/php/upload/image/20160418/1460941460202232.png"
+        ]
+      },
+      "zh": {
+        "title": "【J37】涂层软布磨金属砂带",
+        "slug": "j37-soft-cloth-belt-97",
+        "excerpt": "J37 采用煅烧刚玉和中软布基，适合钢铁、铝合金、锌合金复杂形面的砂磨抛光，尤其适用于薄壁金属件。",
+        "specs": {
+          "model": "J37",
+          "abrasive": "煅烧刚玉",
+          "backing": "中软布砂带布，白涂层",
+          "grit_range": "80 / 100 / 120 / 150 / 180 / 240 / 320 / 400 / 600",
+          "dimensions": "50 × 2108 mm；48 × 2108 mm",
+          "process": "钢铁、铝合金和锌合金复杂面砂磨抛光；不锈钢杯、水暖洁具、家具五金及薄壁金属件。",
+          "highlights": "白涂层有助于细腻划丝、防粘盖并增加耐磨；软布适合复杂形面和自由磨削；划丝均匀。",
+          "applications": "薄壁件、异形金属件和家具五金表面处理。",
+          "notes": "原站建议橡胶接触轮硬度 70°–45°，齿槽比 1–2，或套在麻轮上使用。"
+        }
+      },
+      "en": {
+        "title": "J37 Coated Soft Cloth Belt for Metal",
+        "slug": "j37-soft-cloth-belt",
+        "excerpt": "J37 combines calcined alumina with a medium-soft cloth backing for finishing complex steel, aluminium and zinc alloy surfaces, especially thin-wall parts.",
+        "specs": {
+          "model": "J37",
+          "abrasive": "Calcined alumina",
+          "backing": "Medium-soft cloth belt backing with white coating",
+          "grit_range": "80 / 100 / 120 / 150 / 180 / 240 / 320 / 400 / 600",
+          "dimensions": "50 × 2108 mm; 48 × 2108 mm",
+          "process": "Finishing complex steel, aluminium and zinc alloy surfaces; stainless cups, plumbing fittings, furniture hardware and thin-wall metal parts.",
+          "highlights": "The white coating supports fine scratch patterns, helps resist loading and adds wear resistance; the soft cloth follows complex shapes.",
+          "applications": "Thin-wall parts, shaped metal components and furniture hardware.",
+          "notes": "The original listing recommends a rubber contact wheel of 70°–45° hardness, a 1–2 groove ratio, or use over a sisal buff."
+        }
+      }
+    },
+    {
+      "original_id": "76",
+      "category": "paper-belts",
+      "source_url": "http://www.wzfmj.com/index.php/product/prodview/num/163/r_pid/178/r_d/76",
+      "category_source_url": "http://www.wzfmj.com/index.php/product/index/num/163/r_id/178",
+      "images": {
+        "main": "http://www.wzfmj.com/Public/update/14609486368875.jpg",
+        "detail": [
+          "http://www.wzfmj.com/ueditor/php/upload/image/20160418/1460943716948607.png",
+          "http://www.wzfmj.com/ueditor/php/upload/image/20160418/1460945938455221.png"
+        ]
+      },
+      "zh": {
+        "title": "【A77E】木工纸砂带",
+        "slug": "a77e-paper-belt-76",
+        "excerpt": "A77E 以 E 级木浆纸为背基，适合木业平面砂光、宽带砂带、抚磨带以及磨布和磨皮革卷材。",
+        "specs": {
+          "model": "A77E",
+          "abrasive": "整形棕刚玉，不疏不密植砂",
+          "backing": "E 纸，木浆纸，250 克",
+          "grit_range": "80 / 100 / 120 / 150 / 180 / 240 / 320 / 400 / 600",
+          "dimensions": "常见应用尺寸包括 1330 × 2500、630 × 1900、150 × 6700 mm，实际按定制尺寸确认。",
+          "process": "木业平面砂光、二尺小宽带、抚磨带，以及磨布和磨皮革卷材。",
+          "highlights": "全树脂粘接剂，抗静电，有利于排屑；产品成熟稳定。",
+          "applications": "木业平面砂光及布、皮革等柔性材料表面处理。"
+        }
+      },
+      "en": {
+        "title": "A77E Woodworking Paper Belt",
+        "slug": "a77e-paper-belt",
+        "excerpt": "A77E uses E-weight wood pulp paper for woodworking flat sanding, wide belts, conditioning belts, and rolls for cloth or leather finishing.",
+        "specs": {
+          "model": "A77E",
+          "abrasive": "Shaped brown fused alumina with controlled coating density",
+          "backing": "E-weight wood pulp paper, 250 g",
+          "grit_range": "80 / 100 / 120 / 150 / 180 / 240 / 320 / 400 / 600",
+          "dimensions": "Common application sizes include 1330 × 2500, 630 × 1900 and 150 × 6700 mm. Confirm the required custom size.",
+          "process": "Woodworking flat sanding, narrow wide belts, conditioning belts, and rolls for cloth or leather.",
+          "highlights": "Full resin bond with antistatic properties for chip clearance; a mature and stable paper belt.",
+          "applications": "Woodworking flat sanding and flexible-material surface preparation."
+        }
+      }
+    },
+    {
+      "original_id": "116",
+      "category": "hook-loop-discs",
+      "source_url": "http://www.wzfmj.com/index.php/product/prodview/num/162/r_pid/169/r_d/116",
+      "category_source_url": "http://www.wzfmj.com/index.php/product/index/num/162/r_id/169",
+      "images": {
+        "main": "http://www.wzfmj.com/Public/update/14675939357126.png",
+        "detail": [
+          "http://www.wzfmj.com/ueditor/php/upload/image/20160426/1461633776131736.png",
+          "http://www.wzfmj.com/ueditor/php/upload/image/20160416/1460772720172328.png"
+        ]
+      },
+      "zh": {
+        "title": "【K16】布基圆盘砂",
+        "slug": "k16-cloth-disc-116",
+        "excerpt": "K16 采用棕刚玉磨料和 X 布基，5 英寸绒扣砂碟适合木业、铸铁及一般非强力砂磨。",
+        "specs": {
+          "model": "K16",
+          "abrasive": "棕刚玉",
+          "backing": "X 布基，化纤布，轻型硬布",
+          "grit_range": "120 / 180 / 240 / 320 / 400 / 600；5 英寸绒扣常见 60 / 80 / 100，具体以实际供货为准。",
+          "dimensions": "5 英寸绒扣砂碟",
+          "process": "布基圆盘砂；也可用于轻型砂带、宽砂带和小砂卷。",
+          "highlights": "成本稳定，适合非强力砂磨、木业和铸铁等易磨金属。",
+          "applications": "木业、铸铁和一般金属表面打磨。"
+        }
+      },
+      "en": {
+        "title": "K16 X-Weight Cloth Hook & Loop Disc",
+        "slug": "k16-cloth-disc",
+        "excerpt": "K16 combines brown fused alumina with X-weight cloth. The 5-inch hook and loop disc is suited to woodworking, cast iron and general non-heavy sanding.",
+        "specs": {
+          "model": "K16",
+          "abrasive": "Brown fused alumina",
+          "backing": "X-weight cloth, synthetic fabric, light hard cloth",
+          "grit_range": "120 / 180 / 240 / 320 / 400 / 600; common 5-inch hook and loop grits include 60 / 80 / 100. Confirm current availability.",
+          "dimensions": "5-inch hook and loop disc",
+          "process": "Cloth-backed discs; also suitable for light belts, wide belts and small rolls.",
+          "highlights": "Stable cost, intended for non-heavy sanding, woodworking and easily ground metals such as cast iron.",
+          "applications": "Woodworking, cast iron and general metal surface sanding."
+        }
+      }
+    },
+    {
+      "original_id": "117",
+      "category": "psa-discs",
+      "source_url": "http://www.wzfmj.com/index.php/product/prodview/num/162/r_pid/170/r_d/117",
+      "category_source_url": "http://www.wzfmj.com/index.php/product/index/num/162/r_id/170",
+      "images": {
+        "main": "http://www.wzfmj.com/Public/update/14675964783746.png",
+        "detail": [
+          "http://www.wzfmj.com/ueditor/php/upload/image/20160704/1467595817482736.png",
+          "http://www.wzfmj.com/ueditor/php/upload/image/20160704/1467596054972864.png"
+        ]
+      },
+      "zh": {
+        "title": "【A70C】自粘砂碟",
+        "slug": "a70c-psa-disc-117",
+        "excerpt": "A70C 采用煅烧刚玉和蓝色乳胶纸，自粘砂碟适合轮毂、车体、工程机械、有色金属、家具和涂装表面的干磨与抛光。",
+        "specs": {
+          "model": "A70C",
+          "abrasive": "煅烧刚玉",
+          "backing": "蓝色乳胶纸，带涂层",
+          "grit_range": "60 / 80 / 100 / 120 / 150 / 180 / 240 / 320 / 400 / 600 / 800",
+          "process": "轮毂、车体、车门、工程机械、有色金属、家具和机械加工件干磨；木业、家具、树脂制品的白身、腻子和漆面砂光抛光；墙体腻子和涂料抛光。",
+          "highlights": "粗号锋利；适合简单手工具进行平面抛光；常见自粘砂碟品种。",
+          "applications": "汽车、金属加工、家具和涂装表面处理。"
+        }
+      },
+      "en": {
+        "title": "A70C PSA Sanding Disc",
+        "slug": "a70c-psa-disc",
+        "excerpt": "A70C combines calcined alumina with blue latex paper. The PSA disc is suited to dry sanding and finishing on wheels, car bodies, engineering machinery, nonferrous metals, furniture and coated surfaces.",
+        "specs": {
+          "model": "A70C",
+          "abrasive": "Calcined alumina",
+          "backing": "Blue latex paper with coating",
+          "grit_range": "60 / 80 / 100 / 120 / 150 / 180 / 240 / 320 / 400 / 600 / 800",
+          "process": "Dry sanding on wheels, car bodies, doors, engineering machinery, nonferrous metals, furniture and machined parts; sanding and finishing on bare wood, putty and paint; wall putty and coating finishing.",
+          "highlights": "Coarse grits cut sharply; suited to flat finishing with simple hand tools; a common PSA disc option.",
+          "applications": "Automotive, metalworking, furniture and coating surface preparation."
+        }
+      }
+    },
+    {
+      "original_id": "86",
+      "category": "dry-sanding",
+      "source_url": "http://www.wzfmj.com/index.php/product/prodview/num/161/r_pid/166/r_d/86",
+      "category_source_url": "http://www.wzfmj.com/index.php/product/index/num/161/r_id/166",
+      "images": {
+        "main": "http://www.wzfmj.com/Public/update/14610349319423.png",
+        "detail": [
+          "http://www.wzfmj.com/ueditor/php/upload/image/20160418/1460966948473997.png",
+          "http://www.wzfmj.com/ueditor/php/upload/image/20160419/1461034098359975.png"
+        ]
+      },
+      "zh": {
+        "title": "Two Dog 275 干磨砂纸",
+        "slug": "two-dog-275-86",
+        "excerpt": "Two Dog 275 采用氧化铝磨料和咖啡色乳胶纸，适合家具白身、腻子、漆面以及有色金属和涂装表面的干磨抛光。",
+        "specs": {
+          "model": "275",
+          "abrasive": "氧化铝",
+          "backing": "咖啡色乳胶纸，带涂层，疏植砂",
+          "grit_range": "120 / 150 / 240 / 320 / 400 / 600",
+          "process": "家具白身、腻子和漆面砂光抛光；有色金属、软金属、非金属及涂装面；电子等行业。",
+          "highlights": "工业级干磨砂纸；效率高、抗堵塞好；砂光面爽滑；耐折叠、无死折；纸基韧而软；划丝均匀。",
+          "applications": "家具、电子、有色金属和非金属涂装面处理。"
+        }
+      },
+      "en": {
+        "title": "Two Dog 275 Dry Sanding Sheet",
+        "slug": "two-dog-275",
+        "excerpt": "Two Dog 275 combines aluminium oxide with brown latex paper for dry sanding and finishing on bare wood, putty and paint, as well as nonferrous metals and coated surfaces.",
+        "specs": {
+          "model": "275",
+          "abrasive": "Aluminium oxide",
+          "backing": "Brown latex paper, coated, open-coat abrasive",
+          "grit_range": "120 / 150 / 240 / 320 / 400 / 600",
+          "process": "Sanding and finishing on bare wood, putty and paint; nonferrous metals, soft metals, non-metals and coated surfaces; electronics and related applications.",
+          "highlights": "Industrial dry sanding sheet with good efficiency and load resistance; smooth scratch pattern; flexible paper with strong folding resistance.",
+          "applications": "Furniture, electronics, nonferrous metals and coated non-metal surfaces."
+        }
+      }
+    },
+    {
+      "original_id": "115",
+      "category": "fiber-discs",
+      "source_url": "http://www.wzfmj.com/index.php/product/prodview/num/164/r_pid/175/r_d/115",
+      "category_source_url": "http://www.wzfmj.com/index.php/product/index/num/164/r_id/175",
+      "images": {
+        "main": "http://www.wzfmj.com/Public/update/14653745893907.png",
+        "detail": [
+          "http://www.wzfmj.com/ueditor/php/upload/image/20160608/1465374585744629.png",
+          "http://www.wzfmj.com/ueditor/php/upload/image/20160608/1465375721363459.png"
+        ]
+      },
+      "zh": {
+        "title": "钢纸磨片 SAGAR-A0",
+        "slug": "sagar-a0-fibre-disc-115",
+        "excerpt": "SAGAR-A0 采用氧化铝磨料和 0.8 毫米钢纸背基，适合木材、金属和非金属表面的通用打磨。",
+        "specs": {
+          "model": "SAGAR-A0",
+          "abrasive": "氧化铝",
+          "backing": "0.8 毫米钢纸",
+          "grit_range": "24–120",
+          "dimensions": "4–7 英寸",
+          "process": "木材、金属和非金属表面的通用打磨与表面处理。",
+          "highlights": "密植砂；防静电涂层；不变形、防烧伤、抗堵塞。"
+        }
+      },
+      "en": {
+        "title": "SAGAR-A0 Fibre Disc",
+        "slug": "sagar-a0-fibre-disc",
+        "excerpt": "SAGAR-A0 uses aluminium oxide abrasive on a 0.8 mm fibre backing for general sanding on wood, metal and non-metal surfaces.",
+        "specs": {
+          "model": "SAGAR-A0",
+          "abrasive": "Aluminium oxide",
+          "backing": "0.8 mm fibre",
+          "grit_range": "24–120",
+          "dimensions": "4–7 in",
+          "process": "General sanding and surface preparation on wood, metal and non-metal surfaces.",
+          "highlights": "Dense abrasive coating; antistatic coating; resistant to deformation, burning and loading."
+        }
+      }
+    }
+  ]
+}

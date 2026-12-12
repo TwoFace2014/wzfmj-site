@@ -66,6 +66,26 @@ Polylang 已启用 `redirect_lang`，英文静态首页固定为 `/en/`。英文
 /opt/homebrew/opt/php@8.4/bin/php .local-wp/wp-cli.phar --path=.local-wp/wordpress eval-file scripts/setup-wordpress.php
 ```
 
+## 原站产品样例导入
+
+`data/original-products.json` 保存 10 个原站非 3M 产品的来源链接、中英文标题/摘要、Pods 参数、主图和详情图地址。`scripts/import-original-products.php` 会：
+
+- 按 `_wzfmj_original_id` 和语言查找已有产品，重复执行不会创建重复内容。
+- 创建或更新 10 对中英文 `product`，关联 Polylang 翻译并分配到对应分类。
+- 从原站下载主图和详情图到 WordPress 媒体库，写入来源 URL 和 alt 文本。
+- 设置特色图，并保存中英文 Pods 产品参数。
+- 在中文详情内容中追加原站中文详情图；英文详情仅使用主图、翻译摘要和文本参数。
+
+执行方式：
+
+```sh
+/opt/homebrew/opt/php@8.4/bin/php .local-wp/wp-cli.phar --path=.local-wp/wordpress eval-file scripts/import-original-products.php
+```
+
+本机 DNS 将 `www.wzfmj.com` 解析到基准测试网段，WordPress 默认会拒绝该地址。导入脚本只为明确的 `http://www.wzfmj.com/` 来源启用媒体下载白名单，不影响其他外部请求。
+
+当前样例共 20 个产品记录、36 张媒体库图片。上传文件位于被忽略的 `.local-wp/wordpress/wp-content/uploads/`，不会提交到 Git；清单和导入脚本可用于在新环境重现。
+
 ## 数据库与安全边界
 
 - WordPress 当前连接 Homebrew MariaDB，库名为 `wzfmj_local`。本机应用数据库账户凭据保存在被忽略的 `.local-wp/mariadb-credentials.txt`。

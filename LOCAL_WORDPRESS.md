@@ -112,8 +112,8 @@ curl -s http://127.0.0.1:8090/robots.txt
 - 产品详情 CTA 使用 `?inquiry_product=<ID>#inquiry` 预填产品；不要改回 `?product=`，该参数会与 WordPress 产品文章类型查询冲突。
 - 表单通过 `admin-post.php` 提交，使用 nonce、隐藏蜜罐、最短 2 秒/最长 2 小时提交窗口和 IP 30 秒限流。
 - 提交成功后保存为私有 `inquiry` 内容，后台菜单“询盘”可查看姓名、公司、邮箱、电话/微信、产品、语言和留言。
-- 邮件接收地址在“询盘 > 询盘设置”配置，保存为 `wzfmj_inquiry_email`。留空时回退到 WordPress 管理员邮箱，本机当前为 `admin@localhost.local`。
-- 代码会调用 `wp_mail()` 并把返回值写入 `_wzfmj_inquiry_mail_sent`。`1` 只表示邮件已交给服务器邮件系统，不代表已确认送达；正式上线必须配置并验证 SMTP 或服务器邮件投递。
+- 通知邮箱暂不需要配置，默认使用网站公开邮箱 `272386649@qq.com`。“询盘 > 询盘设置”保留为可选覆盖项，保存为 `wzfmj_inquiry_email`；留空时使用默认公开邮箱。
+- 代码会调用 `wp_mail()` 并把返回值写入 `_wzfmj_inquiry_mail_sent`。`1` 只表示邮件已交给服务器邮件系统，不代表已确认送达；当前以后台“询盘”记录为准，后续如需邮件通知再验证服务器投递。
 - 提交结果通过 `?inquiry=success|error&reason=...#inquiry` 回显，英文表单会回到英文联系页。
 
 查看本机询盘并清理测试记录：

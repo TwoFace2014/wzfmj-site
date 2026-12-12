@@ -50,7 +50,7 @@ function wzfmj_inquiry_recipient() {
 	$email = get_option( 'wzfmj_inquiry_email' );
 
 	if ( ! is_email( $email ) ) {
-		$email = get_option( 'admin_email' );
+		$email = '272386649@qq.com';
 	}
 
 	return (string) apply_filters( 'wzfmj_inquiry_recipient', $email );
@@ -309,7 +309,7 @@ function wzfmj_inquiry_register_settings() {
 
 	add_settings_field(
 		'wzfmj_inquiry_email',
-		'接收询盘的邮箱',
+		'通知邮箱（可选）',
 		'wzfmj_inquiry_email_field',
 		'wzfmj-inquiry-settings',
 		'wzfmj_inquiry_notifications'
@@ -339,19 +339,18 @@ function wzfmj_inquiry_sanitize_email( $value ) {
  * Print the notification settings introduction.
  */
 function wzfmj_inquiry_notifications_intro() {
-	echo '<p>新询盘会保存在“询盘”后台列表，并尝试通过 <code>wp_mail()</code> 发送通知。是否真正送达取决于正式服务器的邮件发送配置。</p>';
+	echo '<p>新询盘会保存在“询盘”后台列表，并尝试通过 <code>wp_mail()</code> 发送到网站公开邮箱。此处无需配置；如后续需要更换通知地址，再填写备用邮箱即可。</p>';
 }
 
 /**
  * Render the inquiry notification email field.
  */
 function wzfmj_inquiry_email_field() {
-	$value       = (string) get_option( 'wzfmj_inquiry_email', '' );
-	$recipient   = wzfmj_inquiry_recipient();
-	$admin_email = (string) get_option( 'admin_email' );
+	$value     = (string) get_option( 'wzfmj_inquiry_email', '' );
+	$recipient = wzfmj_inquiry_recipient();
 
 	echo '<input type="email" class="regular-text" name="wzfmj_inquiry_email" value="' . esc_attr( $value ) . '" autocomplete="email">';
-	echo '<p class="description">留空时使用 WordPress 管理员邮箱：' . esc_html( $admin_email ) . '。当前通知接收地址：' . esc_html( $recipient ) . '。</p>';
+	echo '<p class="description">留空时使用网站公开邮箱：272386649@qq.com。当前通知接收地址：' . esc_html( $recipient ) . '。</p>';
 }
 
 /**

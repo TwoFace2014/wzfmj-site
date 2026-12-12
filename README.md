@@ -16,15 +16,21 @@ npm start
 
 编辑 `data/products.json`。为产品增加一条记录，填写稳定且唯一的 `id`、产品 `category`、中英文字段和展示用 `visual`。可用的分类为 `belts`、`discs`、`flap` 和 `nonwoven`。保存后刷新页面即可查看。
 
-当前版本为内容原型，使用独立 JSON 目录以便快速试用产品字段和中英双语内容。正式部署前可以将同一字段结构迁移到 WordPress 产品内容类型，以便在后台维护产品。
+当前版本为内容原型，使用独立 JSON 目录以便快速试用产品字段和中英双语内容。正式网站的方向是评估 WordPress 和成熟主题/插件，再把确认后的产品字段配置到后台维护。当前原型还没有 WordPress 后台。
+
+## 项目计划
+
+完整目标、实施阶段、当前进度和待办事项记录在 [PROJECT_PLAN.md](PROJECT_PLAN.md)。完成阶段或关键决策后同步更新该文件。
 
 ## GitHub
 
-项目采用 Git 管理。创建 GitHub 私有仓库后，设置 `origin` 并推送 `main` 分支：
+项目使用 Git 管理，GitHub 仓库为 `https://github.com/TwoFace2014/wzfmj-site`。当前分支为 `main`，提交前先在本机验证：
 
 ```sh
-git remote add origin git@github.com:YOUR_ACCOUNT/wzfmj-site.git
-git push -u origin main
+git status
+git add README.md PROJECT_PLAN.md
+git commit -m "Update project plan"
+git push
 ```
 
 不要提交服务器凭据、数据库密码或客户联系数据。

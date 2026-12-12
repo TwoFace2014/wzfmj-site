@@ -25,7 +25,7 @@ button { font: inherit; }
 
 .site-header { height: 88px; display: flex; align-items: center; justify-content: space-between; padding: 0 max(48px, calc((100vw - 1280px) / 2)); border-bottom: 1px solid rgba(32, 35, 31, .09); position: relative; z-index: 5; background: var(--paper); }
 .brand { display: inline-flex; align-items: center; flex-shrink: 0; }
-.brand img { display: block; width: 192px; height: 74px; object-fit: contain; background: #fff; }
+.brand img { display: block; width: 192px; height: 74px; object-fit: contain; }
 .main-nav { display: flex; align-items: center; gap: clamp(24px, 3.3vw, 50px); margin-left: auto; margin-right: 48px; }
 .main-nav a, .footer-nav a { font-size: 13px; color: #4e524c; transition: color .2s; }
 .main-nav a:hover, .footer-nav a:hover { color: var(--orange); }

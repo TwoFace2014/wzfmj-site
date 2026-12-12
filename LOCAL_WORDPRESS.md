@@ -6,13 +6,13 @@
 
 - PHP 8.4.28，Homebrew 安装于 `/opt/homebrew/opt/php@8.4/`
 - WordPress 7.2
+- MariaDB 13.1.2，数据库为 `wzfmj_local`，应用账户为 `wzfmj_app`
 - Kadence 1.6.0.2 主题，目前已启用
 - Polylang 3.9.3 插件，目前已启用
 - Pods 3.3.9.2 插件，目前已启用
-- WordPress SQLite Database Integration 3.2.1 的数据库 drop-in
 - WP-CLI，保存在 `.local-wp/wp-cli.phar`
 
-当前项目日期对应的 WordPress 版本较新，Pods 命令行会显示翻译加载过早的兼容性提示。继续定主题和插件前，要在网站目标 PHP/WordPress 版本上复核，并通过后台实际验证产品类型、自定义字段和中英文内容关联。
+Pods 在 WordPress 7.2 下会打印翻译加载过早的 PHP Notice。当前 Pods 字段读写测试通过，但需要在主题和插件定案前复核兼容性。MariaDB 数据库完整性检查通过，PHP WordPress HTTP API 可访问 WordPress.org。WP-CLI 曾出现一次 WordPress.org 安全连接警告，重测没有复现。
 
 ## 启动与访问
 
@@ -29,13 +29,14 @@
 
 静态双语首页原型仍运行于 <http://127.0.0.1:4173>。
 
-## 数据和安全边界
+## 数据库与安全边界
 
-- 本机 SQLite 文件位于 `.local-wp/wzfmj.sqlite`，在 WordPress web 根目录之外。
+- WordPress 当前连接 Homebrew MariaDB，库名为 `wzfmj_local`。本机应用数据库账户凭据保存在被忽略的 `.local-wp/mariadb-credentials.txt`。
+- 迁移前的 SQLite 文件仍保存在 `.local-wp/wzfmj.sqlite`，WordPress web 根目录之外。迁移时创建的 SQLite 数据库、配置和 drop-in 备份也留在 `.local-wp/`。
+- SQLite Database Integration 插件保留在本机但处于停用状态，便于对照迁移前环境。
 - `.local-wp/` 已加入 `.gitignore`。确认敏感信息不会被提交后再提交代码。
 - 这是开发和后台体验验证环境。PHP 内置服务器仅用于本机开发。
-- SQLite 当前只用于本机原型测试。正式服务器数据库应使用服务器实际支持并经验证的 MySQL 或 MariaDB 配置。
-- MariaDB 的 Homebrew 下载曾在容器镜像源处长时间停滞，目前未安装。
+- 正式服务器数据库应使用服务器实际支持并经验证的 MySQL 或 MariaDB 配置。
 
 ## WP-CLI
 
@@ -44,4 +45,15 @@
 ```sh
 /opt/homebrew/opt/php@8.4/bin/php .local-wp/wp-cli.phar --path=.local-wp/wordpress core version
 /opt/homebrew/opt/php@8.4/bin/php .local-wp/wp-cli.phar --path=.local-wp/wordpress plugin list
+/opt/homebrew/opt/php@8.4/bin/php .local-wp/wp-cli.phar --path=.local-wp/wordpress db check
 ```
+
+## 已验证的产品双语工作流
+
+- Polylang 已配置中文 `zh` 为默认语言，英文使用 `en` 路由。
+- `product` 已加入 Polylang 可翻译内容类型。后台产品菜单已注册。
+- Pods 产品类型使用独立数据表，当前字段为型号、磨料、背基、粒度范围、尺寸、工件材料、工序与应用。
+- 已临时创建一对中英文草稿，验证语言指定、翻译关联反查和 `model` 字段保存读取。测试产品已永久删除。
+- 首页 `/` 与英文首页 `/en/` 均返回 HTTP 200。管理后台未登录时会跳转至登录页。
+
+该测试只验证 CMS 数据层和路由。仍需登录后台检查实际编辑体验，并据业务确认字段名称、字段类型、分类层级、产品批量导入和图片维护流程。

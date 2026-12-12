@@ -1,0 +1,46 @@
+[
+  {
+    "id": "abrasive-belts",
+    "category": "belts",
+    "name": { "zh": "砂带", "en": "Abrasive belts" },
+    "description": {
+      "zh": "面向金属磨削与表面处理，按设备、工件和工序匹配砂带方案。",
+      "en": "Abrasive belt solutions matched to your equipment, workpiece and finishing process."
+    },
+    "specification": { "zh": "陶瓷 · 锆刚玉 · 氧化铝", "en": "Ceramic · Zirconia · Aluminium oxide" },
+    "visual": "belt"
+  },
+  {
+    "id": "abrasive-discs",
+    "category": "discs",
+    "name": { "zh": "砂碟与砂纸", "en": "Abrasive discs & sheets" },
+    "description": {
+      "zh": "覆盖金属、涂装和非金属表面处理，支持多种背基与连接方式。",
+      "en": "For metal, coating and non-metal surface preparation, with a range of backings and attachment options."
+    },
+    "specification": { "zh": "绒扣 · 自粘 · 干湿磨", "en": "Hook & loop · PSA · Wet & dry" },
+    "visual": "disc"
+  },
+  {
+    "id": "flap-discs",
+    "category": "flap",
+    "name": { "zh": "砂页盘与砂页轮", "en": "Flap discs & wheels" },
+    "description": {
+      "zh": "为焊缝打磨、去毛刺和表面抛磨提供稳定高效的研磨选择。",
+      "en": "Consistent grinding options for weld removal, deburring and surface finishing."
+    },
+    "specification": { "zh": "平面 · 曲面 · 多种粒度", "en": "Flat · Curved · Multiple grits" },
+    "visual": "flap"
+  },
+  {
+    "id": "nonwoven",
+    "category": "nonwoven",
+    "name": { "zh": "工业百洁布", "en": "Non-woven abrasives" },
+    "description": {
+      "zh": "适用于拉丝、去氧化层、清洁和表面纹理整理等工序。",
+      "en": "For brushing, oxide removal, cleaning and controlled surface texturing."
+    },
+    "specification": { "zh": "片材 · 卷材 · 轮刷", "en": "Sheets · Rolls · Wheels" },
+    "visual": "nonwoven"
+  }
+]

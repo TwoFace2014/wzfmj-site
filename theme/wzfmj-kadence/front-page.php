@@ -62,10 +62,10 @@ $categories = array_slice( wzfmj_top_product_categories(), 0, 4 );
 			<div class="content-empty">
 				<strong><?php echo esc_html( wzfmj_t( 'products_empty_title' ) ); ?></strong>
 				<p><?php echo esc_html( wzfmj_t( 'products_empty_text' ) ); ?></p>
-				<a class="button button-dark" href="<?php echo esc_url( wzfmj_contact_url() ); ?>"><span><?php echo esc_html( wzfmj_t( 'products_contact' ) ); ?></span><span aria-hidden="true">↗</span></a>
+				<a class="button button-dark" href="<?php echo esc_url( wzfmj_inquiry_url() ); ?>"><span><?php echo esc_html( wzfmj_t( 'products_contact' ) ); ?></span><span aria-hidden="true">↗</span></a>
 			</div>
 		<?php endif; ?>
-		<div class="product-bottom"><span><?php echo esc_html( wzfmj_t( 'product_hint' ) ); ?></span><a href="<?php echo esc_url( wzfmj_products_url() ); ?>"><span><?php echo esc_html( wzfmj_t( 'product_ask' ) ); ?></span><span aria-hidden="true">↗</span></a></div>
+		<div class="product-bottom"><span><?php echo esc_html( wzfmj_t( 'product_hint' ) ); ?></span><a href="<?php echo esc_url( wzfmj_inquiry_url() ); ?>"><span><?php echo esc_html( wzfmj_t( 'product_ask' ) ); ?></span><span aria-hidden="true">↗</span></a></div>
 	</section>
 
 	<section class="application-section" id="applications">
@@ -115,7 +115,7 @@ $categories = array_slice( wzfmj_top_product_categories(), 0, 4 );
 					<a href="mailto:272386649@qq.com"><span><?php echo esc_html( wzfmj_t( 'contact_email' ) ); ?></span><strong>272386649@qq.com</strong><span aria-hidden="true">↗</span></a>
 					<div><span><?php echo esc_html( wzfmj_t( 'contact_address' ) ); ?></span><strong><?php echo esc_html( wzfmj_t( 'contact_address_value' ) ); ?></strong></div>
 				</div>
-				<a class="button button-orange" href="mailto:272386649@qq.com?subject=<?php echo esc_attr( rawurlencode( 'zh' === wzfmj_lang() ? '产品咨询' : 'Product enquiry' ) ); ?>"><span><?php echo esc_html( wzfmj_t( 'contact_button' ) ); ?></span><span aria-hidden="true">↗</span></a>
+				<a class="button button-orange" href="<?php echo esc_url( wzfmj_inquiry_url() ); ?>"><span><?php echo esc_html( wzfmj_t( 'contact_button' ) ); ?></span><span aria-hidden="true">↗</span></a>
 			</div>
 		</div>
 	</section>

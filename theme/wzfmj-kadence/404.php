@@ -14,7 +14,7 @@ get_header();
 		<p class="page-intro"><?php echo esc_html( wzfmj_t( 'page_not_found_text' ) ); ?></p>
 		<div class="hero-actions">
 			<a class="button button-dark" href="<?php echo esc_url( home_url( '/' ) ); ?>"><span><?php echo esc_html( wzfmj_t( 'back_home' ) ); ?></span><span aria-hidden="true">↗</span></a>
-			<a class="text-link" href="<?php echo esc_url( wzfmj_contact_url() ); ?>"><span><?php echo esc_html( wzfmj_t( 'nav_contact' ) ); ?></span><span aria-hidden="true">→</span></a>
+			<a class="text-link" href="<?php echo esc_url( wzfmj_inquiry_url() ); ?>"><span><?php echo esc_html( wzfmj_t( 'nav_contact' ) ); ?></span><span aria-hidden="true">→</span></a>
 		</div>
 	</section>
 </main>

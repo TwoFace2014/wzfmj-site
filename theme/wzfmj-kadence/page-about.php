@@ -28,7 +28,7 @@ get_header();
 				<?php the_content(); ?>
 			<?php endwhile; ?>
 			<p><?php echo esc_html( wzfmj_t( 'about_description_2' ) ); ?></p>
-			<a class="text-link" href="<?php echo esc_url( wzfmj_contact_url() ); ?>"><span><?php echo esc_html( wzfmj_t( 'contact_button' ) ); ?></span><span aria-hidden="true">↗</span></a>
+			<a class="text-link" href="<?php echo esc_url( wzfmj_inquiry_url() ); ?>"><span><?php echo esc_html( wzfmj_t( 'contact_button' ) ); ?></span><span aria-hidden="true">↗</span></a>
 		</div>
 	</section>
 </main>

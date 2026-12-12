@@ -53,7 +53,7 @@ $product_query = new WP_Query( $query_args );
 					<a class="filter-button<?php echo $term && $term->term_id === $category->term_id ? ' is-active' : ''; ?>" href="<?php echo esc_url( is_wp_error( $link ) ? wzfmj_products_url() : $link ); ?>"><?php echo esc_html( $category->name ); ?></a>
 				<?php endforeach; ?>
 			</div>
-			<a class="text-link desktop-only" href="<?php echo esc_url( wzfmj_contact_url() ); ?>"><span><?php echo esc_html( wzfmj_t( 'product_help' ) ); ?></span><span aria-hidden="true">↗</span></a>
+			<a class="text-link desktop-only" href="<?php echo esc_url( wzfmj_inquiry_url() ); ?>"><span><?php echo esc_html( wzfmj_t( 'product_help' ) ); ?></span><span aria-hidden="true">↗</span></a>
 		</div>
 
 		<?php if ( $product_query->have_posts() ) : ?>
@@ -70,7 +70,7 @@ $product_query = new WP_Query( $query_args );
 			<div class="content-empty">
 				<strong><?php echo esc_html( wzfmj_t( 'products_empty_title' ) ); ?></strong>
 				<p><?php echo esc_html( wzfmj_t( 'products_empty_text' ) ); ?></p>
-				<a class="button button-dark" href="<?php echo esc_url( wzfmj_contact_url() ); ?>"><span><?php echo esc_html( wzfmj_t( 'products_contact' ) ); ?></span><span aria-hidden="true">↗</span></a>
+				<a class="button button-dark" href="<?php echo esc_url( wzfmj_inquiry_url() ); ?>"><span><?php echo esc_html( wzfmj_t( 'products_contact' ) ); ?></span><span aria-hidden="true">↗</span></a>
 			</div>
 			<?php if ( ! $term && ! empty( $categories ) ) : ?>
 				<div class="product-grid category-fallback-grid">
@@ -83,7 +83,7 @@ $product_query = new WP_Query( $query_args );
 
 		<div class="product-bottom">
 			<span><?php echo esc_html( wzfmj_t( 'product_hint' ) ); ?></span>
-			<a href="<?php echo esc_url( wzfmj_contact_url() ); ?>"><span><?php echo esc_html( wzfmj_t( 'product_ask' ) ); ?></span><span aria-hidden="true">↗</span></a>
+			<a href="<?php echo esc_url( wzfmj_inquiry_url() ); ?>"><span><?php echo esc_html( wzfmj_t( 'product_ask' ) ); ?></span><span aria-hidden="true">↗</span></a>
 		</div>
 	</section>
 </main>

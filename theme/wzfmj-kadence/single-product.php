@@ -41,7 +41,7 @@ get_header();
 				<?php endif; ?>
 				<p class="product-detail-summary"><?php echo esc_html( $summary ); ?></p>
 				<div class="hero-actions">
-					<a class="button button-dark" href="<?php echo esc_url( wzfmj_contact_url() ); ?>"><span><?php echo esc_html( wzfmj_t( 'product_inquiry' ) ); ?></span><span aria-hidden="true">↗</span></a>
+					<a class="button button-dark" href="<?php echo esc_url( wzfmj_inquiry_url( $post_id ) ); ?>"><span><?php echo esc_html( wzfmj_t( 'product_inquiry' ) ); ?></span><span aria-hidden="true">↗</span></a>
 					<a class="text-link" href="<?php echo esc_url( wzfmj_products_url() ); ?>"><span><?php echo esc_html( wzfmj_t( 'product_back' ) ); ?></span><span aria-hidden="true">←</span></a>
 				</div>
 			</div>

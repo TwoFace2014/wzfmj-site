@@ -56,6 +56,6 @@ $current_lang   = wzfmj_lang();
 				<?php endforeach; ?>
 			</div>
 		<?php endif; ?>
-		<a class="header-cta" href="<?php echo esc_url( wzfmj_contact_url() ); ?>"><span><?php echo esc_html( wzfmj_t( 'nav_quote' ) ); ?></span><span aria-hidden="true">↗</span></a>
+		<a class="header-cta" href="<?php echo esc_url( wzfmj_inquiry_url() ); ?>"><span><?php echo esc_html( wzfmj_t( 'nav_quote' ) ); ?></span><span aria-hidden="true">↗</span></a>
 	</div>
 </header>

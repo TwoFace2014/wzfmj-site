@@ -7,6 +7,8 @@
 
 require_once get_stylesheet_directory() . '/inc/strings.php';
 require_once get_stylesheet_directory() . '/inc/helpers.php';
+require_once get_stylesheet_directory() . '/inc/seo.php';
+require_once get_stylesheet_directory() . '/inc/inquiry.php';
 
 /**
  * Register theme support and navigation locations.
@@ -101,7 +103,7 @@ function wzfmj_document_title( $title ) {
 
 	if ( is_post_type_archive( 'product' ) || is_tax( 'product_category' ) ) {
 		$name = is_tax( 'product_category' ) ? single_term_title( '', false ) : wzfmj_t( 'products_page_title' );
-		return $name . ' | ' . get_bloginfo( 'name' );
+		return $name . ' | ' . wzfmj_seo_site_name();
 	}
 
 	return $title;

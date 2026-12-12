@@ -31,7 +31,7 @@ $applications = array(
 						<h2><?php echo esc_html( $application[0] ); ?></h2>
 						<p><?php echo esc_html( $application[1] ); ?></p>
 					</div>
-					<a class="text-link" href="<?php echo esc_url( wzfmj_contact_url() ); ?>"><span><?php echo esc_html( wzfmj_t( 'application_cta' ) ); ?></span><span aria-hidden="true">↗</span></a>
+					<a class="text-link" href="<?php echo esc_url( wzfmj_inquiry_url() ); ?>"><span><?php echo esc_html( wzfmj_t( 'application_cta' ) ); ?></span><span aria-hidden="true">↗</span></a>
 				</article>
 			<?php endforeach; ?>
 		</div>

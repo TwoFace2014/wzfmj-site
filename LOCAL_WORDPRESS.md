@@ -86,6 +86,43 @@ Polylang 已启用 `redirect_lang`，英文静态首页固定为 `/en/`。英文
 
 当前样例共 20 个产品记录、36 张媒体库图片。上传文件位于被忽略的 `.local-wp/wordpress/wp-content/uploads/`，不会提交到 Git；清单和导入脚本可用于在新环境重现。
 
+## SEO 与站点地图
+
+`theme/wzfmj-kadence/inc/seo.php` 负责当前语言页面的搜索与社交元信息：
+
+- 首页、产品、分类、页面和联系页输出描述、Canonical、Open Graph 与 Twitter Card。
+- 首页输出 Organization / WebSite 结构化数据，产品页输出 Product 和 BreadcrumbList，分类页输出 BreadcrumbList。
+- Canonical 保持在中英文各自页面，不交叉指向另一语言。
+- 404 和搜索结果输出 `noindex, follow`。
+- WordPress 默认站点地图可通过 `/wp-sitemap.xml` 查看，已移除 users sitemap。
+- `robots.txt` 自动加入 `Sitemap: /wp-sitemap.xml`。
+
+快速检查：
+
+```sh
+curl -s http://127.0.0.1:8090/ | rg 'description|canonical|og:'
+curl -s http://127.0.0.1:8090/en/ | rg 'description|canonical|og:'
+curl -s http://127.0.0.1:8090/wp-sitemap.xml
+curl -s http://127.0.0.1:8090/robots.txt
+```
+
+## 询盘表单与后台
+
+- 联系页 `#inquiry` 区块提供中英文表单，必填姓名为 `name`、邮箱为 `email`、需求为 `message`。
+- 产品详情 CTA 使用 `?inquiry_product=<ID>#inquiry` 预填产品；不要改回 `?product=`，该参数会与 WordPress 产品文章类型查询冲突。
+- 表单通过 `admin-post.php` 提交，使用 nonce、隐藏蜜罐、最短 2 秒/最长 2 小时提交窗口和 IP 30 秒限流。
+- 提交成功后保存为私有 `inquiry` 内容，后台菜单“询盘”可查看姓名、公司、邮箱、电话/微信、产品、语言和留言。
+- 邮件接收地址在“询盘 > 询盘设置”配置，保存为 `wzfmj_inquiry_email`。留空时回退到 WordPress 管理员邮箱，本机当前为 `admin@localhost.local`。
+- 代码会调用 `wp_mail()` 并把返回值写入 `_wzfmj_inquiry_mail_sent`。`1` 只表示邮件已交给服务器邮件系统，不代表已确认送达；正式上线必须配置并验证 SMTP 或服务器邮件投递。
+- 提交结果通过 `?inquiry=success|error&reason=...#inquiry` 回显，英文表单会回到英文联系页。
+
+查看本机询盘并清理测试记录：
+
+```sh
+/opt/homebrew/opt/php@8.4/bin/php .local-wp/wp-cli.phar --path=.local-wp/wordpress post list --post_type=inquiry --post_status=any --fields=ID,post_title,post_status
+/opt/homebrew/opt/php@8.4/bin/php .local-wp/wp-cli.phar --path=.local-wp/wordpress post delete <ID> --force
+```
+
 ## 数据库与安全边界
 
 - WordPress 当前连接 Homebrew MariaDB，库名为 `wzfmj_local`。本机应用数据库账户凭据保存在被忽略的 `.local-wp/mariadb-credentials.txt`。
@@ -116,5 +153,7 @@ Polylang 已启用 `redirect_lang`，英文静态首页固定为 `/en/`。英文
 - `/` 与 `/en/` 均返回 HTTP 200，语言属性分别为 `zh-CN` 和 `en-US`，并分别显示中英文正式首页。
 - 管理后台未登录时会跳转至登录页。
 - 已用 Playwright 检查桌面和移动端首页、产品列表、产品详情、分类归档、语言切换和移动导航。产品详情模板使用临时测试产品验证后已删除。
+- 中英文首页、产品、分类、联系页的描述、Canonical、Open Graph 和 JSON-LD 已检查；404/搜索页 noindex、站点地图和 robots.txt 已检查。
+- 询盘表单已验证必填、邮箱格式、错误 nonce、蜜罐、30 秒限流、中英文回跳、产品预填和后台字段保存；桌面与移动端表单无横向溢出。
 
-仍需据业务确认产品字段的最终必填规则、分类层级、产品批量导入和图片/技术资料维护流程；正式产品资料尚未导入。
+仍需据业务确认产品字段的最终必填规则、分类层级、产品批量导入和图片/技术资料维护流程；首批样例已导入，完整正式产品资料仍待确认。

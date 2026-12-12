@@ -26,6 +26,8 @@ npm start
 
 原站各栏目结构、产品分类和待公司确认的信息记录在 [CONTENT_AUDIT.md](CONTENT_AUDIT.md)。
 
+原站产品列表抽查和详情字段建议记录在 [PRODUCT_INVENTORY.md](PRODUCT_INVENTORY.md)。
+
 ## GitHub
 
 项目使用 Git 管理，GitHub 仓库为 `https://github.com/TwoFace2014/wzfmj-site`。当前分支为 `main`，提交前先在本机验证：

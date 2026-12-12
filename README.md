@@ -24,6 +24,8 @@ npm start
 
 完整目标、实施阶段、当前进度和待办事项记录在 [PROJECT_PLAN.md](PROJECT_PLAN.md)。完成阶段或关键决策后同步更新该文件。
 
+原站各栏目结构、产品分类和待公司确认的信息记录在 [CONTENT_AUDIT.md](CONTENT_AUDIT.md)。
+
 ## GitHub
 
 项目使用 Git 管理，GitHub 仓库为 `https://github.com/TwoFace2014/wzfmj-site`。当前分支为 `main`，提交前先在本机验证：

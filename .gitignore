@@ -1,4 +1,5 @@
 .DS_Store
+.local-wp/
 .env
 .env.*
 !.env.example

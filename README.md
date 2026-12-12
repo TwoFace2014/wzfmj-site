@@ -28,6 +28,8 @@ npm start
 
 原站产品列表抽查和详情字段建议记录在 [PRODUCT_INVENTORY.md](PRODUCT_INVENTORY.md)。
 
+本机 WordPress 环境、启动方式和组件版本记录在 [LOCAL_WORDPRESS.md](LOCAL_WORDPRESS.md)。
+
 ## GitHub
 
 项目使用 Git 管理，GitHub 仓库为 `https://github.com/TwoFace2014/wzfmj-site`。当前分支为 `main`，提交前先在本机验证：

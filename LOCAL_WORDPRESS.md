@@ -7,7 +7,8 @@
 - PHP 8.4.28，Homebrew 安装于 `/opt/homebrew/opt/php@8.4/`
 - WordPress 7.2
 - MariaDB 13.1.2，数据库为 `wzfmj_local`，应用账户为 `wzfmj_app`
-- Kadence 1.6.0.2 主题，目前已启用
+- Kadence 1.6.0.2 父主题
+- `wzfmj-kadence` 子主题，目前已启用，源码位于仓库 `theme/wzfmj-kadence/`
 - Polylang 3.9.3 插件，目前已启用
 - Pods 3.3.9.2 插件，目前已启用
 - WP-CLI，保存在 `.local-wp/wp-cli.phar`
@@ -28,6 +29,42 @@ Pods 在 WordPress 7.2 下会打印翻译加载过早的 PHP Notice。当前 Pod
 - 使用 `Control+C` 停止服务
 
 静态双语首页原型仍运行于 <http://127.0.0.1:4173>。
+
+## 当前站点结构
+
+- 中文首页：<http://127.0.0.1:8090/>
+- 英文首页：<http://127.0.0.1:8090/en/>
+- 中文产品中心：<http://127.0.0.1:8090/products/>
+- 英文产品中心：<http://127.0.0.1:8090/en/our-products/>
+- 中文关于、应用、联系：`/about/`、`/applications/`、`/contact/`
+- 英文关于、应用、联系：`/en/about-gofine/`、`/en/solutions/`、`/en/contact-us/`
+
+Polylang 已启用 `redirect_lang`，英文静态首页固定为 `/en/`。英文页面使用独立英文 slug，避免与中文页面路径冲突。
+
+页面模板已经绑定到 WordPress 页面属性，不依赖 slug：
+
+- 产品中心：`page-products.php`
+- 关于五子方：`page-about.php`
+- 应用方案：`page-applications.php`
+- 联系我们：`page-contact.php`
+
+导航当前由主题按当前语言页面生成；后续需要后台可视化菜单时，可在 Polylang 菜单语言设置完成后切换到 WordPress 菜单。
+
+## 初始化脚本
+
+`scripts/setup-wordpress.php` 可重复执行，负责：
+
+- 把 `product` 和 `product_category` 加入 Polylang 可翻译类型。
+- 创建中英文产品分类树及翻译关联。
+- 创建中英文首页、产品、应用、关于、联系页面及翻译关联。
+- 绑定页面模板并设置静态首页。
+- 将 Pods 产品字段标签改为中文，并补充包装、亮点、应用、注意事项和技术资料链接字段。
+
+执行方式：
+
+```sh
+/opt/homebrew/opt/php@8.4/bin/php .local-wp/wp-cli.phar --path=.local-wp/wordpress eval-file scripts/setup-wordpress.php
+```
 
 ## 数据库与安全边界
 
@@ -52,11 +89,12 @@ Pods 在 WordPress 7.2 下会打印翻译加载过早的 PHP Notice。当前 Pod
 
 - Polylang 已配置中文 `zh` 为默认语言，英文使用 `en` 路由。
 - `product` 已加入 Polylang 可翻译内容类型。后台产品菜单已注册。
-- Pods 产品类型使用独立数据表，当前字段为型号、磨料、背基、粒度范围、尺寸、工件材料、工序与应用。
+- Pods 产品类型使用独立数据表，当前字段为型号、磨料、背基、粒度范围、尺寸 / 规格、适用工件材料、工序与应用、包装规格、产品亮点、应用说明、注意事项和技术资料链接。
 - 已临时创建一对中英文草稿，验证语言指定、翻译关联反查和 `model` 字段保存读取。测试产品已永久删除。
 - Playwright 桌面端检查确认产品后台列表显示中文、英文筛选状态；新增产品表单显示语言选择和英文翻译入口，Pods 字段可在表单中编辑。
-- 后台字段标签目前为英文，编辑界面使用经典编辑器。检查时使用临时 Editor 账户登录，检查完成后该账户已删除。
-- `/` 与 `/en/` 均返回 HTTP 200，语言属性分别为 `zh-CN` 和 `en-US`。当前站点尚未设置正式首页，两条路由均显示 Kadence 的未找到/搜索模板。
+- 后台字段标签已改为中文，编辑界面使用经典编辑器。
+- `/` 与 `/en/` 均返回 HTTP 200，语言属性分别为 `zh-CN` 和 `en-US`，并分别显示中英文正式首页。
 - 管理后台未登录时会跳转至登录页。
+- 已用 Playwright 检查桌面和移动端首页、产品列表、产品详情、分类归档、语言切换和移动导航。产品详情模板使用临时测试产品验证后已删除。
 
-仍需据业务确认字段名称、字段类型、分类层级、产品批量导入和图片维护流程，并建立正式首页及其他页面。
+仍需据业务确认产品字段的最终必填规则、分类层级、产品批量导入和图片/技术资料维护流程；正式产品资料尚未导入。

@@ -20,6 +20,22 @@ npm start
 
 当前版本为内容原型，使用独立 JSON 目录以便快速试用产品字段和中英双语内容。正式网站的方向是评估 WordPress 和成熟主题/插件，再把确认后的产品字段配置到后台维护。当前原型还没有 WordPress 后台。
 
+## WordPress 本机站点
+
+WordPress 主题源码位于 `theme/wzfmj-kadence`，是一个以 Kadence 为父主题的子主题。`.local-wp/wordpress/wp-content/themes/wzfmj-kadence` 通过符号链接指向该目录，修改主题源码后刷新页面即可生效。
+
+主题包含双语首页、产品列表、产品详情、产品分类归档、关于、应用、联系和 404 模板。界面文案按当前 Polylang 语言输出，产品分类、页面和语言切换由 WordPress 后台维护。
+
+初始化或重新同步本机站点数据：
+
+```sh
+/opt/homebrew/opt/php@8.4/bin/php .local-wp/wp-cli.phar --path=.local-wp/wordpress eval-file scripts/setup-wordpress.php
+```
+
+该脚本可重复执行，用于创建中英文产品分类、页面、翻译关联、首页设置，并把产品字段标签配置为中文。
+
+本机 WordPress 地址为 <http://127.0.0.1:8090/>，英文首页为 <http://127.0.0.1:8090/en/>。启动方式和后台账号位置见 [LOCAL_WORDPRESS.md](LOCAL_WORDPRESS.md)。
+
 ## 项目计划
 
 完整目标、实施阶段、当前进度和待办事项记录在 [PROJECT_PLAN.md](PROJECT_PLAN.md)。完成阶段或关键决策后同步更新该文件。

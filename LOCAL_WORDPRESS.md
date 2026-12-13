@@ -132,6 +132,21 @@ curl -s http://127.0.0.1:8090/robots.txt
 - 这是开发和后台体验验证环境。PHP 内置服务器仅用于本机开发。
 - 正式服务器数据库应使用服务器实际支持并经验证的 MySQL 或 MariaDB 配置。
 
+## 公网测试部署
+
+2026-12-13 已将当前站点部署到阿里云上海轻量应用服务器，用于公网验收。
+
+- 实例：`WordPress-dfwh`，地域 `cn-shanghai`，规格 `2C1G`；公网 IP `47.117.57.176`，私网 IP `172.24.60.9`。
+- 系统与服务：Alibaba Cloud Linux 3，Nginx 1.26.3，PHP 8.3.25，MariaDB 10.5.27，WordPress 7.2。
+- 站点目录：`/www/wwwroot/wordpress`；站点维护文件和导入脚本位于 `/www/wwwroot/wzfmj-site`。
+- 启用主题：Kadence 1.6.0.2 父主题和 `wzfmj-kadence` 0.1.0 子主题。
+- 启用插件：Polylang 3.9.3、Pods 3.3.9.2。本地导入的 17 个产品、中文/英文页面、分类、菜单和 SEO 配置均已迁移。
+- 数据库从本机导出后导入，并将 `http://127.0.0.1:8090` 替换为 `http://47.117.57.176`。
+- 已创建 1G Swap `/swapfile`；PHP-FPM 的 `pm.max_children` 已从默认 50 收紧到 5，适配 1G 内存。
+- 部署前备份位于 `/www/backup/wzfmj-predeploy-20261213-101439/`，包含 `wordpress-files.tar.gz` 和 `wordpress.sql`，仅保存在服务器上。
+- 后台可使用迁移后的本机测试管理员账号登录；后台、询盘、产品页和站点地图均已验证。
+- 当前测试站使用 IP 和 HTTP，尚未配置正式域名、HTTPS 和域名切换。正式上线时需更新 `home`、`siteurl`，替换 IP，配置 Nginx 域名和证书，并重新生成伪静态。
+
 ## WP-CLI
 
 查看本机 WordPress 版本和插件：

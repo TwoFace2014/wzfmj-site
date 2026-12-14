@@ -21,15 +21,8 @@ $categories = array_slice( wzfmj_top_product_categories(), 0, 4 );
 			</div>
 			<div class="hero-footnote"><span class="status-dot"></span><span><?php echo esc_html( wzfmj_t( 'hero_footnote' ) ); ?></span></div>
 		</div>
-		<div class="hero-visual" aria-label="<?php echo esc_attr( 'zh' === wzfmj_lang() ? '工业研磨材料展示' : 'Industrial abrasive materials' ); ?>">
-			<div class="visual-grid"></div>
-			<div class="hero-orbit orbit-one"></div>
-			<div class="hero-orbit orbit-two"></div>
-			<div class="belt-loop"><div class="belt-inner"><span>GOFINE · ABRASIVE BELT · </span></div></div>
-			<div class="visual-disc disc-large"><span></span></div>
-			<div class="visual-disc disc-small"><span></span></div>
-			<div class="visual-caption"><span>01 / 04</span><strong><?php echo esc_html( wzfmj_t( 'visual_caption' ) ); ?></strong></div>
-			<div class="visual-label"><span class="label-dot"></span><span><?php echo esc_html( wzfmj_t( 'visual_label' ) ); ?></span></div>
+		<div class="hero-visual">
+			<img src="<?php echo esc_url( get_stylesheet_directory_uri() . '/assets/hero-banner.jpg' ); ?>" width="2078" height="757" alt="<?php echo esc_attr( wzfmj_t( 'hero_image_alt' ) ); ?>" fetchpriority="high" decoding="async">
 		</div>
 		<div class="hero-side-note" aria-hidden="true">SURFACE · PROCESS · PERFORMANCE</div>
 	</section>

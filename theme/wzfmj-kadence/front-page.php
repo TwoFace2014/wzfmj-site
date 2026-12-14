@@ -44,6 +44,21 @@ $categories = array_slice( wzfmj_top_product_categories(), 0, 4 );
 		</div>
 	</section>
 
+	<section class="live-section section-shell" aria-labelledby="home-live-title">
+		<a class="live-card" href="<?php echo esc_url( wzfmj_live_url() ); ?>" target="_blank" rel="noopener noreferrer">
+			<div class="live-copy">
+				<p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span><span><?php echo esc_html( wzfmj_t( 'live_eyebrow' ) ); ?></span></p>
+				<h2 id="home-live-title"><?php echo wp_kses_post( wzfmj_t( 'live_title' ) ); ?></h2>
+				<p class="live-description"><?php echo esc_html( wzfmj_t( 'live_description' ) ); ?></p>
+			</div>
+			<div class="live-action">
+				<span class="live-badge"><span class="live-badge-dot" aria-hidden="true"></span><span>LIVE</span></span>
+				<span class="button button-light live-button"><span><?php echo esc_html( wzfmj_t( 'live_cta' ) ); ?></span><span aria-hidden="true">↗</span></span>
+				<span class="live-note"><?php echo esc_html( wzfmj_t( 'live_note' ) ); ?></span>
+			</div>
+		</a>
+	</section>
+
 	<section class="content-section products-section section-shell" id="products">
 		<div class="section-heading">
 			<div>

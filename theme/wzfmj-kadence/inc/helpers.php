@@ -65,6 +65,15 @@ function wzfmj_products_url() {
 }
 
 /**
+ * Return the Alibaba.com product live session URL.
+ *
+ * @return string
+ */
+function wzfmj_live_url() {
+	return 'https://www.alibaba.com/live/expert-is-online-to-answer-all_f43cd9b9-25ae-4bd5-8907-67766fc0e715.html?referrer=copylink&from=share';
+}
+
+/**
  * Return top-level product categories for the current language.
  *
  * @param bool $hide_empty Whether to hide empty categories.
